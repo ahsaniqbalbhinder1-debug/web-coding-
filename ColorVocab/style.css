@@ -1,0 +1,31 @@
+/* Style each color title to match its meaning */
+#red {
+  color: red;
+}
+
+#blue {
+  color: blue;
+}
+
+#orange {
+  color: orange;
+}
+
+#green {
+  color: green;
+}
+
+#yellow {
+  color: yellow;
+}
+
+/* Make all color titles have normal font weight */
+.color-title {
+  font-weight: normal;
+}
+
+/* Make all images 200px by 200px */
+img {
+  height: 200px;
+  width: 200px;
+}
